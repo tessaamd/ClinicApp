@@ -1,10 +1,3 @@
-//
-//  AppDelegate.swift
-//  ClinicApp
-//
-//  Created by Александр Дмитриевский on 29.09.2025.
-//
-
 import UIKit
 
 @main
